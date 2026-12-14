@@ -1,0 +1,12 @@
+{
+      "name": "Vue ThreeJS Dev",
+        "portsAttributes": {
+            "5173": {
+                  "label": "App Preview",
+                        "onAutoForward": "openBrowser"
+                            }
+                              },
+                                "postAttachCommand": "npm install && npm run dev -- --host"
+                                }
+                                
+}
