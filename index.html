@@ -205,7 +205,7 @@
                 <textarea v-model="persona.systemPrompt" rows="2"></textarea>
                 <label>Importált chat script (JSON memória):</label>
                 <textarea v-model="memoryJson" placeholder='[{"role":"user","content":"Szia"}]' rows="3"></textarea>
-                <button class="btn active" @click="showModal=false">Mentés és Bezárás</button>
+                <button class="btn active" @click="showModalFunction()">Mentés és Bezárás</button>
             </div>
         </div>
     </div>
@@ -256,6 +256,11 @@
 
                 let scene, camera, renderer, controls;
                 let character, leftBrow, rightBrow, mouthMesh, textPlaneMesh;
+
+                function showModalFunction(){
+                    showModal = !showModal
+                    alert("most ")
+                }
 
                 function toggleVoice() {
                     config.voiceEnabled = !config.voiceEnabled;
