@@ -23,17 +23,6 @@
     document.head.appendChild(mapScript);
   </script>
 
-  <script src="https://unpkg.com"></script>
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://unpkg.com",
-        "three/addons/": "https://unpkg.com"
-      }
-    }
-  </script>
-
-
     <style>
         * {
             box-sizing: border-box;
@@ -237,12 +226,12 @@
 
   function startApp() {
 
-
+ const showModal = ref(false);
+                
         createApp({
             setup() {
                 const canvasRef = ref(null);
-                const showModal = ref(false);
-                const selectedPreset = ref(null);
+               const selectedPreset = ref(null);
                 const userPrompt = ref('');
                 const currentEmotion = ref('neutral');
                 let isTalking = false;
