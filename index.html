@@ -155,7 +155,7 @@
     <div id="app">
         <div ref="canvasRef" class="canvas-container"></div>
 
-        <div class="ui-layer">
+        <div class="ui-layer" v-if="!showModal">
             <div>
                 <div class="top-bar interactive">
                     <button class="btn" :class="{ active: config.aiEnabled }"
@@ -199,13 +199,14 @@
         <div v-if="showModal" class="modal interactive">
             <div class="modal-box">
                 <h3>Persona és Memória</h3>
+                <h1>asfsdggdsgs</h1>
                 <label>Karakter neve:</label>
                 <input v-model="persona.name">
                 <label>System Prompt (Személyiség):</label>
                 <textarea v-model="persona.systemPrompt" rows="2"></textarea>
                 <label>Importált chat script (JSON memória):</label>
                 <textarea v-model="memoryJson" placeholder='[{"role":"user","content":"Szia"}]' rows="3"></textarea>
-                <button class="btn active" @click="showModal=false">Mentés és Bezárás</button>
+                <button class="btn active" @click="(showModal=false)">Mentés és Bezárás</button>
             </div>
         </div>
     </div>
@@ -231,7 +232,7 @@
             setup() {
                 const canvasRef = ref(null);
 
- const showModal = ref(true);
+                const showModal = ref(false);
                const selectedPreset = ref(null);
                 const userPrompt = ref('');
                 const currentEmotion = ref('neutral');
