@@ -8,7 +8,7 @@
       <script>
     // Biztonságos Vue 3 betöltő (így másoláskor sem vágódik le az URL vége)
     const vueScript = document.createElement('script');
-    vueScript.src = 'https://' + 'https://unpkg.com' + 'vue@3.4.21/dist/vue.global.prod.js';
+    vueScript.src = 'https://' + 'unpkg.com' + 'vue@3.4.21/dist/vue.global.prod.js';
     document.head.appendChild(vueScript);
 
     // Biztonságos Three.js Import Map generálás
@@ -16,8 +16,8 @@
     mapScript.type = 'importmap';
     mapScript.textContent = JSON.stringify({
       imports: {
-        "three": "https://" + "https://unpkg.com" + "three@0.160.0/build/three.module.js",
-        "three/addons/": "https://" + "https://unpkg.com" + "three@0.160.0/examples/jsm/"
+        "three": "https://" + "unpkg.com" + "three@0.160.0/build/three.module.js",
+        "three/addons/": "https://" + "unpkg.com" + "three@0.160.0/examples/jsm/"
       }
     });
     document.head.appendChild(mapScript);
@@ -225,7 +225,7 @@
   }, 50);
 
   function startApp() {
-
+window.alert("hellooooo")
                 
         createApp({
             setup() {
@@ -259,7 +259,7 @@
 
                 function showModalFunction(){
                     showModal = !showModal
-                    alert("most ")
+                    window.alert("most ")
                 }
 
                 function toggleVoice() {
