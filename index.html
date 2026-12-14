@@ -198,6 +198,7 @@
 
         <div v-if="showModal" class="modal interactive">
             <div class="modal-box">
+                asdgj
                 <h3>Persona és Memória</h3>
                 <label>Karakter neve:</label>
                 <input v-model="persona.name">
@@ -205,7 +206,7 @@
                 <textarea v-model="persona.systemPrompt" rows="2"></textarea>
                 <label>Importált chat script (JSON memória):</label>
                 <textarea v-model="memoryJson" placeholder='[{"role":"user","content":"Szia"}]' rows="3"></textarea>
-                <button class="btn active" @click="showModal = false">Mentés és Bezárás</button>
+                <button class="btn active" @click="showModal=false">Mentés és Bezárás</button>
             </div>
         </div>
     </div>
